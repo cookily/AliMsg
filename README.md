@@ -13,3 +13,7 @@
 3. 将resources下的core.properties.sample改为core.properties，并填写相关配置
 
 [参考文档](http://open.taobao.com/docs/api.htm?spm=a219a.7395905.0.0.mh46qn&apiId=25450)
+
+## Devin Review Test
+
+This is a test pull request for Devin Review.
